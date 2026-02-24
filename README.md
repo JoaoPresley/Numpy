@@ -1,2 +1,2 @@
 # Numpy
-Estudando biblioteca Numpy pela DSAacademy
+🚀 Estudando biblioteca Numpy pela DSAacademy
